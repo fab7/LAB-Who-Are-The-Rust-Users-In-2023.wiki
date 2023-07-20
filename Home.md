@@ -1,6 +1,6 @@
 # Who Are The Rust Users in 2023?
 
-![Alt text](./images/Rust_Blog_Header_Image.png)<p align="center">
+![](https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/Rust_Blog_Header_Image.png)
 
 I was recently sharing my passion for building and programming systems with a colleague. During that exchange, he strongly recommended that I learn the **Rust** language in the near future  and get involved in its ecosystem.
 
@@ -14,7 +14,7 @@ With that goal in mind, I used the *2023 Stack Overflow Annual Survey* dataset t
 - *What are the languages used in 2023 by the developers who plan to work with Rust in 2024?*
 - *In what other languages do the Rust users plan to work in 2024?*
 
-## What the Stack Overflow survey results already tells us about Rust
+## What the Stack Overflow survey results already tell us about Rust
 
 The Stack Overflow survey is conducted every year among tens of thousands of developers who share how they learn new and level up, 
 which tools they’re using, how much they earn and how they are looking ahead to the future.
@@ -30,10 +30,10 @@ With respect to the Rust language, you will learn that:
 
 ## Refining the statistical population of Rust users
 
-In this study, we were specifically interested by the status of the professional community of Rust users. We therefore restricted the statistical population to **active professional developers**, thus excluding publics such as full-time students, hobbyists, learners and retirees. This led to the following population being considered:
+In this study, we were specifically interested by the status of the professional community of Rust users. We therefore restricted the statistical population to **active professional developers**, thus excluding public such as full-time students, hobbyists, learners and retirees. This led to the following population being considered:
 
 <p align="center">
-  <img src="./images/Active_professional_developers.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/Active_professional_developers.png" />
 </p>
  
 We further defined the following three groups of users to focus on:
@@ -52,7 +52,7 @@ As a first step, it may be interesting to compare your own profile with that of 
 If you are for example heavily involved in hardware development, the opportunities of leveraging Rust might be less important than in the server back-end development.
 
 <p align="center"> 
-    <img src="./images/What_are_the_job_types_of_the_Rust_lovers.png" />
+    <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_are_the_job_types_of_the_Rust_lovers.png" />
 </p>
 
 As you can read from the bar chart, the language is going to offer you much more opportunities in the fields of full-stack and back-end types of developments, which stand out with more than **57.5%** of the Rust lovers already doing extensive work in those areas. Rust is also particularly suitable for embedded systems which naturally shows up in third position (**5.9%**), ahead of front-end (**2.8%**) and before research, cloud infrastructure and gaming.
@@ -62,7 +62,7 @@ As you can read from the bar chart, the language is going to offer you much more
 Second, you might want to consider the salary  early in your investigation process as the more crowded the field, the lower the salary usually is.
 
 <p align="center">
-  <img src="./images/What_are_the_best_paying_Rust_types_of_jobs.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_are_the_best_paying_Rust_types_of_jobs.png" />
 </p>
 
 The median salary of the Rust lovers is **$88,000** and the best paying jobs are in the areas of  technical evangelists, cloud infrastructure engineers as well as the usual managerial positions. 
@@ -74,7 +74,7 @@ With the first question, we were suggesting to try and position your profile aga
 However, another good indicator could be to compare the languages that your like against the languages mastered by other Rust admirers out there. You might well be riding the same wave.      
 
 <p align="center">
-  <img src="./images/What_languages_do_Rust_admirers_develop_in_2023.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_languages_do_Rust_admirers_develop_in_2023.png" />
 </p>
 
 I did not expect the network above to be so crowded. I nevertheless decided to keep it as is to graphically represent the attraction this language has among developers currently working in over 30 different languages.
@@ -82,7 +82,7 @@ I did not expect the network above to be so crowded. I nevertheless decided to k
 The first third (**29.1%**) of all admirer responses indicate that they are using high-level scripting languages such as *JavaScript*. *Python* and *TypeScript*. Then come the application and admin oriented languages such as *SQL*, *HTML/CSS* and *Bash* (**24.3%** of the responses) before another series of high-level compiled languages such as *Java*, *C#*, *C++* and *Go*.
 
 <p align="center">
-  <img src="./images/What_languages_do_Rust_admirers_develop_most_in_2023.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_languages_do_Rust_admirers_develop_most_in_2023.png" />
 </p>
 
 ### Q4 -  What languages do the Rust users want to code in 2024?
@@ -90,7 +90,7 @@ The first third (**29.1%**) of all admirer responses indicate that they are usin
 According to *Stack Overflow*, Rust is on its eight year as the most loved language with more than 80% of developers saying they want to continue using it. With such popularity, one may wonder if there exists a life after Rust, and if so, which one?
 
 <p align="center">
-  <img src="./images/What_languages_do_Rust_users_want_to_code_in_2024.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_languages_do_Rust_users_want_to_code_in_2024.png" />
 </p>
 
 Surprisingly, the network showing what next languages the Rust lovers want to work with, is also extremely dense. This may indicate that the formulation of the question was maybe too broad and that many respondents miss-interpreted it.
@@ -100,7 +100,7 @@ Interestingly, aside from *JavaScript* which drops sharply in the ranking,  the 
 Otherwise, the popularity of Rust is definitively confirmed by our findings with **85%** of the active professional developers answering in the same way.
 
 <p align="center">
-  <img src="./images/What_languages_do_Rust_users_want_to_code_most_in_2024.png" />
+  <img src="https://github.com/fab7/LAB-Data-Science-Blog-Post/blob/main/images/What_languages_do_Rust_users_want_to_code_most_in_2024.png" />
 </p>
 
 ## Key Takeaways
